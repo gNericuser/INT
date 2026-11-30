@@ -11,10 +11,10 @@ from __future__ import annotations
 import argparse
 import json
 
+import osint_shared.models  # noqa: F401  (registers tables on Base.metadata)
 from osint_feed_sdk import registry
 from osint_shared.config import get_settings
 from osint_shared.db import Base, create_engine_for, session_factory_for
-import osint_shared.models  # noqa: F401  (registers tables on Base.metadata)
 
 
 def main() -> None:
