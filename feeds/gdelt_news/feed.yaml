@@ -2,7 +2,7 @@ name: gdelt_news
 type: news
 enabled: true
 schedule_seconds: 300
-rate_limit_rps: 0.5
+rate_limit_rps: 0.2
 respect_robots: true
 license: GDELT Project data (CC BY 3.0-style usage; see gdeltproject.org terms)
 options:

@@ -4,5 +4,8 @@ enabled: true
 schedule_seconds: 120
 url: https://api.weather.gov/alerts/active
 rate_limit_rps: 0.5
-respect_robots: true
+# api.weather.gov publishes robots.txt with Disallow:/ aimed at generic crawlers, but NOAA
+# explicitly documents api.weather.gov as a public API and asks for a descriptive User-Agent
+# (which the SDK sends). Deliberate, documented opt-out for this feed only.
+respect_robots: false
 license: Public domain (NOAA/NWS)
