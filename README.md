@@ -29,6 +29,19 @@ docker compose logs -f
 # open http://localhost:5173  (admin / OSINT_ADMIN_PASSWORD)
 ```
 
+## Portable mode (no Docker/Postgres/Redis)
+
+```bash
+cd web && npm install && npm run build   # build the UI once
+python scripts/portable.py                # or: make portable
+# open http://127.0.0.1:8000  (login: admin / <printed password>)
+```
+
+One process runs the API, the feed scheduler and the built UI, using SQLite
+(`osint-portable.db`) and the in-memory event bus, so live SSE updates work.
+A random admin password is generated and printed on startup unless
+`OSINT_ADMIN_PASSWORD` is set. Streaming feeds (AIS) need the full stack.
+
 Local development without Docker:
 
 ```bash

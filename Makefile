@@ -1,6 +1,9 @@
 PY ?= python3
 
-.PHONY: install test lint up down logs run-feed web-dev web-build
+.PHONY: install test lint up down logs run-feed web-dev web-build portable
+
+portable:
+	$(PY) scripts/portable.py
 
 install:
 	$(PY) -m pip install -e packages/shared -e packages/feed_sdk -e packages/pipeline -e apps/api -e apps/worker

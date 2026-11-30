@@ -59,11 +59,15 @@ class HttpClient:
         if rp is None:
             rp = urllib.robotparser.RobotFileParser()
             scheme = urlparse(url).scheme or "https"
-            rp.set_url(f"{scheme}://{host}/robots.txt")
+            robots_url = f"{scheme}://{host}/robots.txt"
             try:
-                rp.read()
+                resp = self._client.get(robots_url, timeout=10.0, follow_redirects=True)
+                if resp.status_code == 200:
+                    rp.parse(resp.text.splitlines())
+                else:
+                    rp.allow_all = True  # no robots.txt -> treat as allowed
             except Exception:
-                rp.allow_all = True  # no robots.txt reachable -> treat as allowed
+                rp.allow_all = True  # robots.txt unreachable -> treat as allowed
             with self._robots_lock:
                 self._robots[host] = rp
         return rp
