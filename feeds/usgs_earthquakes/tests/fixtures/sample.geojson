@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "us7000abcd",
+      "geometry": {"type": "Point", "coordinates": [-122.5, 37.8, 8.0]},
+      "properties": {
+        "mag": 5.1,
+        "place": "10km SSW of Some City, California",
+        "time": 1730000000000,
+        "tsunami": 0,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000abcd/executive",
+        "title": "M 5.1 - 10km SSW of Some City, California"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us7000efgh",
+      "geometry": {"type": "Point", "coordinates": [138.5, -37.2, 12.5]},
+      "properties": {
+        "mag": 6.4,
+        "place": "Near the coast of Some Region",
+        "time": 1730000100000,
+        "tsunami": 1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000efgh/executive",
+        "title": "M 6.4 - Near the coast of Some Region"
+      }
+    }
+  ]
+}

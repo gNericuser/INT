@@ -1,0 +1,19 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY packages/shared /app/packages/shared
+COPY packages/feed_sdk /app/packages/feed_sdk
+COPY packages/pipeline /app/packages/pipeline
+COPY apps/worker /app/apps/worker
+COPY feeds /app/feeds
+COPY data /app/data
+
+RUN pip install --no-cache-dir \
+    -e packages/shared -e packages/feed_sdk -e packages/pipeline -e apps/worker
+
+ENV PYTHONUNBUFFERED=1 \
+    OSINT_FEEDS_DIR=/app/feeds \
+    AUTO_CREATE_DB=true
+
+CMD ["celery", "-A", "osint_worker.celery_app", "worker", "-l", "info"]

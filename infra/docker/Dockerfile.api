@@ -1,0 +1,21 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY packages/shared /app/packages/shared
+COPY packages/feed_sdk /app/packages/feed_sdk
+COPY packages/pipeline /app/packages/pipeline
+COPY apps/api /app/apps/api
+COPY feeds /app/feeds
+COPY data /app/data
+
+RUN pip install --no-cache-dir \
+    -e packages/shared -e packages/feed_sdk -e packages/pipeline -e apps/api
+
+ENV PYTHONUNBUFFERED=1 \
+    OSINT_FEEDS_DIR=/app/feeds \
+    AUTO_CREATE_DB=true
+
+EXPOSE 8000
+
+CMD ["uvicorn", "osint_api.main:app", "--host", "0.0.0.0", "--port", "8000"]

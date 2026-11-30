@@ -1,0 +1,18 @@
+{
+  "Message": {
+    "MessageType": "PositionReport",
+    "PositionReport": {
+      "UserID": 366999999,
+      "Latitude": 37.8,
+      "Longitude": -122.4,
+      "Sog": 12.5,
+      "Cog": 270.0,
+      "NavigationalStatus": "Under way using engine"
+    }
+  },
+  "MetaData": {
+    "MMSI": 366999999,
+    "ShipName": "EVER GIVEN",
+    "time_utc": "2024-10-27T12:00:00Z"
+  }
+}

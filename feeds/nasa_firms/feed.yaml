@@ -1,0 +1,12 @@
+name: nasa_firms
+type: wildfire
+enabled: false  # requires FIRMS_MAP_KEY from https://firms.modaps.eosdis.nasa.gov/api/map_key/
+schedule_seconds: 600
+rate_limit_rps: 0.2
+respect_robots: true
+license: NASA FIRMS (public, attribution appreciated)
+options:
+  map_key_env: FIRMS_MAP_KEY
+  area: "USA_contiguous_and_HI"
+  day_range: 1
+  product: "VIIRS_SNPP_NRT"

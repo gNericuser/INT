@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.abc",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-122.6, 37.5], [-122.2, 37.5], [-122.2, 37.9], [-122.6, 37.9], [-122.6, 37.5]]]
+      },
+      "properties": {
+        "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.abc",
+        "event": "Flood Warning",
+        "headline": "Flood Warning issued October 27 at 12:00PM PDT",
+        "description": "Flooding is occurring in the area.",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Likely",
+        "areaDesc": "San Francisco County",
+        "senderName": "NWS San Francisco Bay Area",
+        "onset": "2024-10-27T12:00:00-07:00",
+        "expires": "2024-10-27T18:00:00-07:00"
+      }
+    }
+  ]
+}

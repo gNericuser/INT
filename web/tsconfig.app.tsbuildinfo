@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/auth.tsx","./src/main.tsx","./src/types.ts","./src/components/AlertsPanel.tsx","./src/components/EntitiesPanel.tsx","./src/components/EventDetail.tsx","./src/components/FilterBar.tsx","./src/components/LayerPanel.tsx","./src/components/Login.tsx","./src/components/TopBar.tsx","./src/map/MapView.tsx"],"version":"5.6.3"}

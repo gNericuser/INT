@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-0.1276, 51.5072]},
+      "properties": {"id": "poi-london", "name": "London", "kind": "city", "description": "Reference location"}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [139.6917, 35.6895]},
+      "properties": {"id": "poi-tokyo", "name": "Tokyo", "kind": "city", "description": "Reference location"}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-74.006, 40.7128]},
+      "properties": {"id": "poi-nyc", "name": "New York", "kind": "city", "description": "Reference location"}
+    }
+  ]
+}
