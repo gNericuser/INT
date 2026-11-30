@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osint-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "PyJWT>=2.8",
+    "redis>=5",
+    "osint-shared",
+    "osint-feed-sdk",
+    "osint-pipeline",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

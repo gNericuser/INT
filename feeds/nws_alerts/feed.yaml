@@ -1,0 +1,8 @@
+name: nws_alerts
+type: weather_alert
+enabled: true
+schedule_seconds: 120
+url: https://api.weather.gov/alerts/active
+rate_limit_rps: 0.5
+respect_robots: true
+license: Public domain (NOAA/NWS)

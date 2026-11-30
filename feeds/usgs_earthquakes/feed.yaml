@@ -1,0 +1,8 @@
+name: usgs_earthquakes
+type: earthquake
+enabled: true
+schedule_seconds: 60
+url: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson
+rate_limit_rps: 0.5
+respect_robots: true
+license: Public domain (USGS)

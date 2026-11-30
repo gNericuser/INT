@@ -1,0 +1,12 @@
+name: opensky_adsb
+type: aircraft
+enabled: true
+schedule_seconds: 30
+url: https://opensky-network.org/api/states/all
+rate_limit_rps: 0.2
+respect_robots: true
+license: CC BY-SA 4.0 (OpenSky Network) — attribution required
+options:
+  # optional HTTP basic auth via env vars OPENSKY_USERNAME / OPENSKY_PASSWORD
+  auth_env_user: OPENSKY_USERNAME
+  auth_env_pass: OPENSKY_PASSWORD

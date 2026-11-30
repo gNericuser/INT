@@ -1,0 +1,24 @@
+{
+  "articles": [
+    {
+      "url": "https://example.com/story-1",
+      "title": "Protests erupt in capital city",
+      "seendate": "20241027120000",
+      "domain": "example.com",
+      "language": "English",
+      "sourcecountry": "United States",
+      "lat": 38.9,
+      "lon": -77.03
+    },
+    {
+      "url": "https://example.org/story-2",
+      "title": "Article without geolocation",
+      "seendate": "20241027113000",
+      "domain": "example.org",
+      "language": "English",
+      "sourcecountry": "Germany",
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

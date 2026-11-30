@@ -1,0 +1,9 @@
+name: known_locations
+type: poi
+enabled: true
+schedule_seconds: 3600
+rate_limit_rps: 0.1
+respect_robots: false  # local file, no HTTP
+license: user-provided
+options:
+  path: data/known_locations.geojson

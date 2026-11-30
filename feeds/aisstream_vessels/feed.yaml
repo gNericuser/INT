@@ -1,0 +1,7 @@
+name: aisstream_vessels
+type: vessel
+enabled: false  # enable and set AISSTREAM_API_KEY to activate the live stream
+stream: true
+stream_seconds: 300
+rate_limit_rps: 0.2
+license: AIS data via aisstream.io (check provider terms)
